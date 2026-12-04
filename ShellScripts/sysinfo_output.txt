@@ -1,0 +1,14 @@
+==================================================
+Name: Nandini | Roll No: 2601060101 | Date: Fri Dec  4 17:32:05 UTC 2026
+==================================================
+CPU Model: 11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz
+CPU Cores: 4
+Memory: Total: 3.7Gi | Used: 408Mi
+
+Top 3 Processes by CPU Usage:
+    PID COMMAND         %CPU
+    107 systemd-udevd    0.3
+      1 systemd          0.1
+     56 systemd-journal  0.0
+==================================================
+Report generated successfully.
