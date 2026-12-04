@@ -16,3 +16,6 @@ Beginner Developer Ecosystem Portfolio by Nandini (Roll No: 2601060101, K.R. Man
 - Backup Demo: `Screenshots/backup_demo.png`
 - GitHub Profile: `Screenshots/github_profile.png`
 - LinkedIn Profile: `Screenshots/linkedin_profile.png`
+
+---
+*Maintained by Nandini (2601060101) — K.R. Mangalam University*
